@@ -7,8 +7,20 @@
     <title>HTML Tutorial:694259022</title>
     <!-- internal style sheet -->
     <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+
+            margin: 10px 50px;
+        }
+
         h1 {
             color: red;
+            font-size: 48px;
         }
 
         h2 {
@@ -28,21 +40,28 @@
 
             padding: 20px 0 0 0;
         }
+
+
+        footer {
+            background-color: black;
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
     </style>
 </head>
 
 <body>
-    <h1 class="color-heading">HTML Tutorial by awiga chimtoey</h1>
+    <h1 id="top">HTML Tutorial by awiga chimtoey</h1>
     <p>Welcome to the HTML tutorial. Click on the topics below to start learning:</p>
 
     <!-- <h2 style="color: rgb(4, 24, 202);">topics </h2> -->
 
     <!-- หัวเรื่องเมนู -->
     <h2>topics </h2>
-
     <ul>
-        <li>Introduction to HTML</li>
-        <li>HTML Document Structure</li>
+        <li><a href="#Introduction">Introduction to HTML</a></li>
+        <li><a href="#Structure">HTML Document Structure</a></li>
         <li>Heading</li>
         <li>Paragraph</li>
         <li>Text Formatting</li>
@@ -53,12 +72,12 @@
         <li>HTML Forms</li>
         <li>Embedding Multimedia (Audio & Video)</li>
         <li>Semantic HTML</li>
-        <li>Workshop</li>
+        <li><a href="#workshop">Workshop</a></li>
     </ul>
     <hr>
 
     <!-- เนื้อหาส่วนที่ 1 -->
-    <h2 class="subtitle-color">Introduction to HTML </h2>
+    <h2 id="Introduction" class="subtitle-color">Introduction to HTML </h2>
     <pre>
         - HTML stands for Hyper Text Markup Language 
         - HTML is the standard markup language for creating Web pages 
@@ -70,11 +89,13 @@
         - HTML can embed programs written in a scripting language such as JavaScript, which affects the behavior and content of web pages 
         - HTML is not a programming language, but a markup language
     </pre>
-    <p>Top</p>
+    <p><a href="#top">Top</a></p>
     <hr>
 
+
+
     <!-- เนื้อหาส่วนที่ 2 -->
-    <h2 class="subtitle-color">HTML Document Structure </h2>
+    <h2 id="Structure" class="subtitle-color">HTML Document Structure </h2>
     <P>An HTML document has the following basic structure...</P>
     <pre>
          &lt;!DOCTYPE html>: ระบุว่าเป็นเอกสาร HTML5
@@ -92,58 +113,148 @@
          alt="A description of the image"> Top
    
     </pre>
-
-    <p>Top</p>
+    <p><a href="#top">Top</a></p>
     <hr>
+
+
 
     <!-- เนื้อหาส่วนที่ 3 -->
-    <h2 class="subtitle-color"> </h2>
-    <P> </P>
+    <h2 class="subtitle-color">Heading </h2>
+    <P>workshop</P>
     <pre>
-
+            HTML headings are defined with the &lt;h1> to &lt;h6> tags...
+            - &lt;h1&gt;: Heading 1
+            - &lt;h2&gt;: Heading 2
+            - &lt;h3&gt;: Heading 3
+            - &lt;h4&gt;: Heading 4
+            - &lt;h5&gt;: Heading 5
+            - &lt;h6&gt;: Heading 6
     </pre>
-    <p>Top</p>
+    <p><a href="#top">Top</a></p>
     <hr>
+
 
 
     <!-- เนื้อหาส่วนที่ 4 -->
-    <h2 class="subtitle-color"> </h2>
-    <P> </P>
+    <h2 class="subtitle-color">Paragraph </h2>
+    <P>workshop</P>
     <pre>
+        HTML paragraphs are defined with the &lt;p> tag...
+        - &lt;p&gt;: Paragraph Top
 
     </pre>
-    <p>Top</p>
+    <p><a href="#top">Top</a></p>
     <hr>
 
 
     <!-- เนื้อหาส่วนที่ 5 -->
-    <h2 class="subtitle-color"> </h2>
-    <P> </P>
+    <h2 class="subtitle-color">Text Formatting </h2>
+    <P>workshop</P>
     <pre>
-
+            HTML provides various elements to format text...
+            - &lt;h1&gt; to &lt;h6&gt;: Headings
+            - &lt;p&gt;: Paragraph
+            - &lt;pre&gt;: Preformatted text
+            - &lt;b&gt;: Bold text
+            - &lt;strong&gt;: Important text
+            - &lt;i&gt;: Italic text
+            - &lt;em&gt;: Emphasized text
+            - &lt;u&gt;: Underline text
+            - &lt;ins&gt;: Inserted text
+            - &lt;del&gt;: Deleted text
+            - &lt;s&gt;: Strikethrough text
+            - &lt;strike&gt;: Strikethrough text
+            - &lt;small&gt;: Smaller text
+            - &lt;big&gt;: Big text
+            - &lt;mark&gt;: Marked/highlighted text
+            - &lt;sub&gt;: Subscript text
+            - &lt;sup&gt;:Superscript text
+            - &lt;blockquote&gt;: Block quotation
+            - &lt;q&gt;: Inline quotation
+            - &lt;code&gt;: Code snippet Top
     </pre>
-    <p>Top</p>
+    <p><a href="#top">Top</a></p>
     <hr>
 
 
     <!-- เนื้อหาส่วนที่ 6 -->
-    <h2 class="subtitle-color"> </h2>
-    <P> </P>
+    <h2 class="subtitle-color">Creating Links </h2>
+    <P>workshop </P>
     <pre>
-
-    </pre>
-    <p>Top</p>
+                HTML links are defined with the &lt;a> tag...
+                - &lt;a href="url" target=""&gt;Link text&lt;/a&gt;
+                -The href attribute specifies the URL of the page the link goes to
+                - The target attribute specifies where to open the linked document
+                            - _self: Open the linked document in the same window/tab
+                            - _blank: Open the linked document in a new window/tab
+                            - _parent: Open the linked document in the parent frame
+                            - _top: Open the linked document in the full body of the window
+                - The link text is the visible part of the link
+                - Anchor links:
+                            - Use the href attribute with the # symbol to link to a specific part of the page
+                            - Use the id attribute to define the section to link to
+                            - Example: &lt;a href="#section"&gt;Go to Section&lt;/a&gt;
+                            - Example: &lt;h3 id="section"&gt;This is the Section&lt;/h3&gt;
+                - Email links:
+                            - Use the mailto: prefix to create an email link
+                            - Example: &lt;a href="mailto:support@example.com">email us&lt;/a&gt;
+                - Download links:
+                            - Use the download attribute to create a download link
+                            - Example: &lt;a href="file.txt" download&gt;Download Text File&lt;/a&gt;
+        </pre>
+    <p><a href="#top">Top</a></p>
     <hr>
 
 
     <!-- เนื้อหาส่วนที่ 7 -->
-    <h2 class="subtitle-color"> </h2>
-    <P> </P>
+    <h2 class="subtitle-color"> Lists (Ordered and Unordered)</h2>
+    <P>workshop </P>
     <pre>
+        HTML lists are defined with the &lt;ul&gt;, &lt;ol&gt;, and &lt;li&gt; tags...
+        - &lt;ul&gt;: Unordered list
+        - &lt;ol&gt;: Ordered list
+        - &lt;li&gt;: List item
+        - Unordered list:
+        - Use the &lt;ul&gt;tag to create an unordered list
+        - Use the &lt;li&gt; tag to create each list item
+        - Example:
+        &lt;ul&gt;
+        &lt;li&gt;Coffee&lt;/li&gt;
+        &lt;li&gt;Tea&lt;/li&gt;
+        &lt;li&gt;Milk&lt;/li&gt;
+        &lt;/ul&gt;
+        - Ordered list:
+        - Use the &lt;ol&gt; tag to create an ordered list
+        - Use the &lt;li&gt; tag to create each list item
+        - Example:
+        &lt;ol&gt;
+        &lt;li&gt;Coffee&lt;/li&gt;
+        &lt;li&gt;Tea&lt;/li&gt;
+        &lt;li&gt;Milk&lt;/li&gt;
+        &lt;/ol&gt;
+        - List style types:
+        - Use the list-style-type property to define the style of the list
+        - Example: &lt;ul style="list-style-type: disc;"&gt;
+        - Example: &lt;ul style="list-style-type: circle;"&gt;
+        - Example: &lt;ul style="list-style-type: square;"&gt;
+        - Example: &lt;ul style="list-style-type: none;"&gt;
+        - Example: &lt;ol type="1"&gt;
+        - Example: &lt;ol type="A"&gt;
+        - Example: &lt;ol type="a"&gt;
+        - Example: &lt;ol type="I"&gt;
+        - Example: &lt;ol type="i"&gt;
+        - Example: &lt;ol type="A" start="3"&gt;
+        - Example: &lt;ol type="1" start="3"&gt;
+        - Example: &lt;ol style="list-style-type: decimal;"&gt;
+        - Example: &lt;ol style="list-style-type: upper-alpha;"&gt;
+        - Example: &lt;ol style="list-style-type: lower-alpha;"&gt;
+        - Example: &lt;ol style="list-style-type: upper-roman;"&gt;
+        - Example: &lt;ol style="list-style-type: lower-roman;"&gt;
 
     </pre>
-    <p>Top</p>
+    <p><a href="#top">Top</a></p>
     <hr>
+
 
 
     <!-- เนื้อหาส่วนที่ 8 -->
@@ -152,7 +263,7 @@
     <pre>
 
     </pre>
-    <p>Top</p>
+    <p><a href="#top">Top</a></p>
     <hr>
 
 
@@ -162,7 +273,7 @@
     <pre>
 
     </pre>
-    <p>Top</p>
+    <p><a href="#top">Top</a></p>
     <hr>
 
 
@@ -172,7 +283,7 @@
     <pre>
 
     </pre>
-    <p>Top</p>
+    <p><a href="#top">Top</a></p>
     <hr>
 
 
@@ -182,9 +293,21 @@
     <pre>
 
     </pre>
-    <p>Top</p>
+    <p><a href="#top">Top</a></p>
     <hr>
 
+    <h2 id="workshop">More My Workshop</h2>
+    <ul>
+        <li>Workshop 01</li>
+        <li>Workshop 02</li>
+        <li>Workshop 03</li>
+
+    </ul>
+    <p><a href="#top">Top</a></p>
+
+    <footer>
+        <p>&copy; Web Tutorial by awiga chimtoey</p>
+    </footer>
 
 </body>
 
