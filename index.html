@@ -62,17 +62,19 @@
     <ul>
         <li><a href="#Introduction">Introduction to HTML</a></li>
         <li><a href="#Structure">HTML Document Structure</a></li>
-        <li>Heading</li>
-        <li>Paragraph</li>
-        <li>Text Formatting</li>
-        <li>Creating Links</li>
-        <li>Lists (Ordered and Unordered)</li>
-        <li>Adding Images</li>
-        <li>Creating Tables</li>
-        <li>HTML Forms</li>
-        <li>Embedding Multimedia (Audio & Video)</li>
-        <li>Semantic HTML</li>
+        <li><a href="#Headings">Headings</a></li>
+        <li><a href="#Paragraph">Paragraph</a></li>
+        <li><a href="#TextFormatting">Text Formatting</a></li>
+        <li><a href="#CreatingLinks">Creating Links</a></li>
+        <li><a href="#Lists">Lists (Ordered and Unordered)</a></li>
+        <li><a href="#AddingImages">Adding Images</a></li>
+        <li><a href="#CreatingTables">Creating Tables</a></li>
+        <li><a href="#HTMLForms">HTML Forms</a></li>
+        <li><a href="#EmbeddingMultimedia">Embedding Multimedia (Audio & Video)</a></li>
+        <li><a href="#SemanticHTML">Semantic HTML</a></li>
         <li><a href="#workshop">Workshop</a></li>
+
+
     </ul>
     <hr>
 
@@ -119,7 +121,7 @@
 
 
     <!-- เนื้อหาส่วนที่ 3 -->
-    <h2 class="subtitle-color">Heading </h2>
+    <h2 id="Headings" class="subtitle-color">Headings </h2>
     <P>workshop</P>
     <pre>
             HTML headings are defined with the &lt;h1> to &lt;h6> tags...
@@ -136,7 +138,7 @@
 
 
     <!-- เนื้อหาส่วนที่ 4 -->
-    <h2 class="subtitle-color">Paragraph </h2>
+    <h2 id="Paragraph" class="subtitle-color">Paragraph </h2>
     <P>workshop</P>
     <pre>
         HTML paragraphs are defined with the &lt;p> tag...
@@ -148,7 +150,7 @@
 
 
     <!-- เนื้อหาส่วนที่ 5 -->
-    <h2 class="subtitle-color">Text Formatting </h2>
+    <h2 id="TextFormatting" class="subtitle-color">Text Formatting </h2>
     <P>workshop</P>
     <pre>
             HTML provides various elements to format text...
@@ -178,7 +180,7 @@
 
 
     <!-- เนื้อหาส่วนที่ 6 -->
-    <h2 class="subtitle-color">Creating Links </h2>
+    <h2 id="CreatingLinks" class="subtitle-color">Creating Links </h2>
     <P>workshop </P>
     <pre>
                 HTML links are defined with the &lt;a> tag...
@@ -207,7 +209,7 @@
 
 
     <!-- เนื้อหาส่วนที่ 7 -->
-    <h2 class="subtitle-color"> Lists (Ordered and Unordered)</h2>
+    <h2 id="Lists" class="subtitle-color"> Lists (Ordered and Unordered)</h2>
     <P>workshop </P>
     <pre>
         HTML lists are defined with the &lt;ul&gt;, &lt;ol&gt;, and &lt;li&gt; tags...
@@ -256,51 +258,128 @@
     <hr>
 
 
-
     <!-- เนื้อหาส่วนที่ 8 -->
-    <h2 class="subtitle-color"> </h2>
-    <P> </P>
+    <h2 id="AddingImages" class="subtitle-color"> Adding Images </h2>
+    <P> workshop</P>
     <pre>
+          HTML images are defined with the &lt;img&gt; tag...
+    - &lt;img src="url" alt="description"&gt;
+    - The src attribute specifies the URL of the image
+    - The alt attribute provides a description of the image
+    - The width and height attributes provide the size of the image
+    - Example: &lt;img src="image.jpg" alt="description of image"&gt;
+    - Example: &lt;img src="image.jpg" alt="description of image" width="300" height="200"&gt;
+    - Image alignment:
+    - Use the align attribute to specify the alignment of an image
+    - Example: &lt;img src="image.jpg" alt="description" align="left"&gt;
+    - Example: &lt;img src="image.jpg" alt="description" align="right"&gt;
+    - Image border:
+    - Use the border attribute to add a border around an image
+    - Example: &lt;img src="image.jpg" alt="description" border="1"&gt;
+    - Image link:
+    - Use the &lt;a&gt; tag to create a link around an image
+    - Example: &lt;a href="url"&gt;&lt;img src="image.jpg" alt="description"&gt;&lt;/a&gt;
+    - Image gallery:
+    - Use the &lt;div&gt; tag to create an image gallery
+    - Use the &lt;img&gt; tag to display each image
+    - Example:
+    &lt;div class="gallery"&gt;
+    &lt;img src="image1.jpg" alt="Image 1"&gt;
+    &lt;img src="image2.jpg" alt="Image 2"&gt;
+    &lt;img src="image3.jpg" alt="Image 3"&gt;
+    &lt;/div&gt;
+    - flex box:
+    - Use the display: flex; property to create a flex container
+    - Use the gap property to create space between flex items
+    - Example:
+    .gallery {
+    display: flex;
+    gap: 10px;
+    }
+    .gallery img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    }
 
     </pre>
     <p><a href="#top">Top</a></p>
     <hr>
-
+    
 
     <!-- เนื้อหาส่วนที่ 9 -->
-    <h2 class="subtitle-color"> </h2>
-    <P> </P>
+    <h2 id="CreatingTables" class="subtitle-color">Creating Tables</h2>
+    <P>Workshop 1 </P>
+    <P>Workshop 2 </P>
     <pre>
-
+           HTML tables are defined with the &lt;table&gt;, &lt;tr&gt;, &lt;th&gt;, and &lt;td&gt; tags...
+           - &lt;table&gt;: Table
+           - &lt;tr&gt;: Table row
+           - &lt;th&gt;: Table header
+           - &lt;td&gt;: Table data/cell
     </pre>
     <p><a href="#top">Top</a></p>
     <hr>
 
-
+        
     <!-- เนื้อหาส่วนที่ 10 -->
-    <h2 class="subtitle-color"> </h2>
-    <P> </P>
+    <h2 id="HTMLForms" class="subtitle-color">  HTML Forms</h2>
+    <P>HTML forms are defined with the &lt;form&gt; tag... </P>
     <pre>
-
+         หัวข้อเกี่ยวกับฟอร์ม
+        1. โครงสร้างพื้นฐานของฟอร์ม
+             - &lt;form>: ใชเ้ป็นตวัครอบขอ้มูลในฟอรม์
+             - action และ method (GET/POST): การกำหนดปลายทางและวิธีส่งข้อมลู
+        2. ชนิดของอินพุต (Input Types)
+             - &lt;input>: ชนดิต่างๆ เช่น text, password, email, number,
+               radio, checkbox, date, file
+             - &lt;textarea>: ช่องขอ้ความขนาดใหญ่
+             - &lt;select> และ &lt;option>: เมนูแบบเลื่อนลง
+             - &lt;datalist>: รายการตัวเลือกที่กำหนดไว้ล่วงหน้า
+             - &lt;optgroup>: กลุ่มตัวเลือก
+             - &lt;fieldset> และ &lt;legend>: กลุ่มข้อมูลที่เกี่ยวข ้อง
+        3. ปุ่ มในฟอร์ม
+             - &lt;button>: ปุ่มทั่วไป
+             - &lt;input type="submit"> และ &lt;input type="reset">: ปุ่มส่งและล้างข้อมลู
+             - &lt;input type="button">: ปุ่มทั่วไป
+             - &lt;input type="image">: ปุ่มรูปภาพ
+             - &lt;input type="file">: ปุ่มอัพโหลดไฟล์
+        4. การจัดการป้ายก ากับ (Labels)
+             - &lt;label>: เพอื่ เชอื่ มกับ &lt;input> (ช่วยเพิ่ม การเข้าถึง)
+             - for: ระบุ id ของอินพุตที่เกี่ยวข ้อง
+        5. การตรวจสอบข้อมูล (Validation)
+             - คุณสมบัติเช่น required, min, max, pattern
+             - การใช ้JavaScript เพื่อทำการตรวจสอบ
+        6. ฟอร์มแบบสมัยใหม่ (HTML5)
+             - placeholder: ตัวอย่างขอ้ความในช่องอนิพุต
+             - autofocus: ให้ฟอร์มเริ่มต้นโฟกัส
+        7. การส่ง ฟอรม์ (Form Submission)
+             - การส่ง ข้อมลู ไปยังเซริฟ์เวอร์
+             - การใช ้JavaScript (เช่น onsubmit)
     </pre>
     <p><a href="#top">Top</a></p>
     <hr>
 
 
     <!-- เนื้อหาส่วนที่ 11 -->
-    <h2 class="subtitle-color"> </h2>
-    <P> </P>
+    <h2 id="SemanticHTML" class="subtitle-color">Semantic HTML</h2>
+    <P>Semantic HTML elements clearly define the content of a web page... </P>
     <pre>
-
+         - &lt;header&gt;: Defines a header for a document or section
+         - &lt;nav&gt;: Defines navigation links
+         - &lt;section&gt;: Defines a section in a document
+         - &lt;article&gt;: Defines an article
+         - &lt;aside&gt;: Defines content aside from the page content
+         - &lt;footer&gt;: Defines a footer for a document or section
     </pre>
     <p><a href="#top">Top</a></p>
     <hr>
 
+
     <h2 id="workshop">More My Workshop</h2>
     <ul>
-        <li>Workshop 01</li>
-        <li>Workshop 02</li>
-        <li>Workshop 03</li>
+        <li><a href="#Workshop01">Workshop 01 : rebbit</a></li>
+        <li><a href="#Workshop02">Workshop 02 : Login</a></li>
 
     </ul>
     <p><a href="#top">Top</a></p>
